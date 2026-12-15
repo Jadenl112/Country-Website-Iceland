@@ -16,7 +16,7 @@ body {
   width: 100%;        
   height: 550px;
   overflow: hidden; 
-  padding-bottom: 75px;
+  padding-bottom: 15px;
 }
 
 
@@ -52,8 +52,15 @@ a {
 
 .p1 {
   font-family: monospace;
-  color: rgb(0, 0, 0);
+  color: rgb(8, 36, 112);
   padding: 70px;
+  text-align: center;
+}
+
+.p2 {
+  font-family: monospace;
+  color: rgb(8, 36, 112);
+  padding: 20px;
   text-align: center;
 }
 
@@ -75,19 +82,63 @@ a {
 
 
 .copyright {
-  background-color: rgba(32, 46, 48, 0.3);
+  background-color: rgb(2, 17, 85);
+  color: aliceblue;
   padding:20px;
   transform: translate(0%, +150%);
 }
 
 .tl img{
   flex:1;
-  padding-left: 100px;
+  padding-left: 300px;
   width: 300px;
 }
 
 .tr{
   flex:1;
-  padding-left: 500px;
+  padding-left: 70px;
   font-family: 'Times New Roman', Times, serif;
+  color: rgb(4, 5, 99);
+}
+
+.box {
+  display: flex;
+  background-color: #ffffff;
+  border: 5px solid #053370;
+  margin-bottom: 25px;
+  padding: 0px;
+}
+
+.div1 {
+  width: 50%;
+}
+
+.div1 img {
+  width: 100%;
+  height: 100%;
+  min-height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.div2 {
+  width: 50%;
+  padding: 40px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.div2 h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #222222;
+}
+
+.div2 p {
+  margin: 0;
+  color: #555555;
+  font-size: 14px;
+  line-height: 1.6;
 }
